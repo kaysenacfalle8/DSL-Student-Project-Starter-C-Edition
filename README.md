@@ -1,4 +1,4 @@
-# DSL-Student-Project-Starter-C-Edition
+# DSL-Student-Project-Starter-C++-Edition
 # [Your Project Name]
 
 ### 👤 Student Name:
